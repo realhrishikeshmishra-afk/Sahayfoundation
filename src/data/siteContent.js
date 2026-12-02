@@ -20,7 +20,7 @@ const mediaSet = [media.classroom, media.hero, media.volunteer, media.classroom]
 
 const content = {
   en: {
-    nav: ['Mission', 'Impact', 'Programs', 'Founder Story', 'Volunteer', 'Gallery'],
+    nav: ['Mission', 'Impact', 'Programs', 'Founder Story', 'Volunteer', 'Gallery', 'Journal'],
     buttons: ['Donate', 'Donate now', 'Volunteer', 'Fund this', 'Read article'],
     hero: ['Not every child is born into amenities.', 'But every child deserves a future.', 'Dignity-led community care', 'SAHAY Foundation turns compassion into classrooms, health access, emergency relief, and a trustworthy path for donors and volunteers to stand beside families.', 'My Story', 'Since 2005, a local promise has grown into a measurable movement for education, health, relief, and hope.', 'Sound on', 'Sound off'],
     mission: ['Our mission', 'Help should never make a person feel small.', 'SAHAY exists to make support feel human, accountable, and close enough to reach before a child, parent, or elder falls through the cracks.'],
@@ -327,7 +327,7 @@ const fill = (entry, code) => {
 const normalize = (entry) => ({
   navItems: entry.nav.map((label, index) => ({
     label,
-    href: ['#mission', '#impact', '#programs', '#founder-story', '#volunteer', '#photo-gallery'][index],
+    href: ['#mission', '#impact', '#programs', '#founder-story', '#volunteer', '#photo-gallery', '#blog'][index],
   })),
   buttons: entry.buttons.donate ? entry.buttons : { donate: entry.buttons[0], donateNow: entry.buttons[1], volunteer: entry.buttons[2], fund: entry.buttons[3], read: entry.buttons[4] },
   hero: entry.hero.headline ? entry.hero : { headline: entry.hero.slice(0, 2), kicker: entry.hero[2], copy: entry.hero[3], storyButton: entry.hero[4], note: entry.hero[5], soundOn: entry.hero[6], soundOff: entry.hero[7] },
